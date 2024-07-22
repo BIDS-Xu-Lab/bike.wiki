@@ -2,7 +2,7 @@
 
 ## Table of Contents
 1. [Introduction](#introduction)
-2. [Installation](#installation)
+2. [System Features](#system features)
 3. [Configuration](#configuration)
 4. [Usage](#usage)
 5. [API Reference](#api-reference)
@@ -14,6 +14,8 @@
 
 ## Introduction
 Welcome to the technical documentation for BIKE (Biomedical Knowledge Explorer), a visual analytics tool leveraging a large language model approach to explore the semantic embedding space of massive publications. This document provides comprehensive information about the installation, configuration, usage, and maintenance of the application.
+
+---
 
 ## System Features
 
