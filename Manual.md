@@ -4,7 +4,6 @@
 1. [Introduction](#introduction)
 2. [Getting Started](#getting-started)
 3. [Features](#features)
-4. [Using the Website](#using-the-website)
 5. [FAQ](#faq)
 6. [Support](#support)
 7. [License](#license)
@@ -49,42 +48,6 @@ Non-functional requirements refer to the aspects of the BIKE system that define 
 #### 4. Support features
 In addition to the system features, support features that aid the user in navigating and utilizing the system efficiently are also needed. This can include tutorials, help sections, customer support, feedback mechanisms, and documentation.
 
-More details will be listed in the following sections.
-
-### Bike Listings
-- **Browse Bikes:** View available bikes for sale or rent.
-- **Search Bikes:** Use filters to find bikes that meet your criteria.
-
-### User Profile
-- **View Profile:** Access your personal profile to see your information and activities.
-- **Edit Profile:** Update your details and preferences.
-
-### Forums
-- **Community Discussions:** Participate in discussions with other users.
-- **Post Questions:** Ask questions and get answers from the community.
-
-### Support
-- **Help Center:** Access FAQs and support articles.
-- **Contact Support:** Reach out to our support team for assistance.
-
----
-
-## Using the Website
-
-### Browsing Bikes
-1. Go to the **Bikes** section from the main menu.
-2. Use the filters on the left sidebar to narrow down your search by type, price, and other criteria.
-3. Click on a bike listing to view more details.
-
-### Managing Your Profile
-1. Click on your username at the top right corner and select **Profile**.
-2. View and edit your personal information.
-3. Save changes by clicking the **Save** button.
-
-### Participating in Forums
-1. Navigate to the **Forums** section from the main menu.
-2. Browse the topics and click on any discussion to view or participate.
-3. Post a new question or reply to existing threads.
 
 ---
 
