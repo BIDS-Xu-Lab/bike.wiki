@@ -8,9 +8,9 @@
     - [Dataset Dropdown](#dataset-dropdown)
     - [View Dropdown](#view-dropdown)
     - [Help Dropdown](#help-dropdown)
-a. [FAQ](#faq)
-b. [Support](#support)
-c. [License](#license)
+10. [FAQ](#faq)
+10. [Support](#support)
+10. [License](#license)
 
 ---
 
