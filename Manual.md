@@ -90,7 +90,7 @@ When clicking the dropdown, users are presented with four options: <br>
 - **Full Screen** <br>
 - **Preferences** <br>
 
-**Year Bar Chart** allows the user to add or remove the component from the bototm of the screen. This component displays a bar chart of the number of points in the graph by year.
+**Year Bar Chart** allows the user to add or remove the component from the bottom of the screen. This component displays a bar chart of the number of points in the graph by year.
 <br>
 ![Year Bar Chart](https://github.com/user-attachments/assets/440df550-611b-4fff-8e68-4917a6175031)
 
