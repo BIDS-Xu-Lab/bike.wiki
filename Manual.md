@@ -4,7 +4,7 @@
 1. [Introduction](#introduction)
 2. [Getting Started](#getting-started)
 3. [Features](#features)
-4. [Dropdown](#dropdown)
+4. [Dropdowns](#dropdowns)
     - [Dataset Dropdown](#dataset-dropdown)
     - [View Dropdown](#view-dropdown)
     - [Help Dropdown](#help-dropdown)
@@ -65,15 +65,44 @@ In addition to the system features, support features that aid the user in naviga
 
 ---
 
-## Dropdown
-The dropdown menus are located in the top right corner of the screen. 
-<img width="303" alt="image" src="https://github.com/user-attachments/assets/535778b0-3a60-4bd6-b371-b5106b24f8cb">
+## Dropdowns
+The dropdown menu is located in the top right corner of the screen. 
+<br>
+![dropdown menu](https://github.com/user-attachments/assets/535778b0-3a60-4bd6-b371-b5106b24f8cb)
 
 ### Dataset Dropdown
 The Dataset dropdown allows users to select different datasets available in the ClinicalNLP Bike system. Users can switch between datasets to explore various data points and gain insights from different sources.
 
+When clicking the dropdown, users are presented with two options: <br>
+- **Load from Local File** <br>
+- **Load from Sample** <br>
+
+**Load from Local File** allows the user to select a TSV file in their local storage and upload the data points to the BIKE Clinical NLP website. Note, this file must be in .TSV format. After a file is selected, the user can **Load the Selected File**. Depending on the size of the file, this can take as long as PINEAPPLE hours. When the file is uploaded, it is ran though the BIKE internal pipeline in order for the user to properly view and interact with the data. 
+
+**Load from Sample** allows the user to select one of the pre-uploaded datasets available for user interaction and investigation. 
+
 ### View Dropdown
-The View dropdown provides options for users to change the way data is displayed. This includes different types of visualizations, such as charts, graphs, and tables, allowing users to interact with the data in a way that best suits their needs.
+The View dropdown provides options for users to change the what is displayed. 
+
+When clicking the dropdown, users are presented with four options: <br>
+- **Year Bar Chart** <br>
+- **Copilot** <br>
+- **Full Screen** <br>
+- **Preferences** <br>
+
+**Year Bar Chart** allows the user to add or remove the component from the bototm of the screen. This component displays a bar chart of the number of points in the graph by year.
+<br>
+![Year Bar Chart](https://github.com/user-attachments/assets/440df550-611b-4fff-8e68-4917a6175031)
+
+Clicking and dragging on either of the bars within the red circles in the image above adjusts the timeframe window for the dataset. Therfore dragging the left bar to the center of the rectangle limits the data to the years 2018 to 2023. Additioanlly, users can drag the window after shortening the endpoints by clicking on the top of the window in the blue circle and sliding in either direction to adjust the timeframe. In this case, the window can be slid to the left to include the years 2015 to 2020. Users can also click on the bar graph itself and drag in either direction to move the window. Finally, users can create their own window by clicking anywhere in the rectangle (for example the green dot) and dragging out to their desired window length. 
+
+As the window timeframe is adjusted, the points in the graph reflect the changes. Thus by shortening the window to 2018 to 2023, only points within this timeframe will appear while the other points will become dormant. 
+
+**Copilot** allows the user to communicate with a chatbot. Please navigate to [chatbot](#chatbot) for a more detailed overview.
+
+**Full Screen** allows the user to enter full screen mode. To exit full screen, press `esc`.
+
+**Preferences** allows the user to edit the color theme. After clicking **Preferences**, click **Color Theme**. This brings up options for **Dark** and **Light** mode. The default color theme for the Bike application is dark mode. 
 
 ### Help Dropdown
 The Help dropdown contains resources to assist users in navigating and utilizing the ClinicalNLP Bike system. This includes links to tutorials, documentation, and contact information for support. It ensures users have access to the necessary tools to effectively use the system.
