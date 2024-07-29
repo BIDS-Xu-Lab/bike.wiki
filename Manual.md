@@ -74,22 +74,19 @@ The dropdown menu is located in the top right corner of the screen.
 The Dataset dropdown allows users to select different datasets available in the ClinicalNLP Bike system. Users can switch between datasets to explore various data points and gain insights from different sources.
 
 When clicking the dropdown, users are presented with two options: <br>
-- **Load from Local File** <br>
-- **Load from Sample** <br>
 
+#### 1. Load from Local File
 **Load from Local File** allows the user to select a TSV file in their local storage and upload the data points to the BIKE Clinical NLP website. Note, this file must be in .TSV format. After a file is selected, the user can **Load the Selected File**. Depending on the size of the file, this can take as long as PINEAPPLE hours. When the file is uploaded, it is ran though the BIKE internal pipeline in order for the user to properly view and interact with the data. 
 
+#### 2. Load from Sample
 **Load from Sample** allows the user to select one of the pre-uploaded datasets available for user interaction and investigation. 
 
 ### View Dropdown
 The View dropdown provides options for users to change the what is displayed. 
 
 When clicking the dropdown, users are presented with four options: <br>
-- **Year Bar Chart** <br>
-- **Copilot** <br>
-- **Full Screen** <br>
-- **Preferences** <br>
 
+#### 1. Year Bar Chart
 **Year Bar Chart** allows the user to add or remove the component from the bottom of the screen. This component displays a bar chart of the number of points in the graph by year.
 <br>
 ![Year Bar Chart](https://github.com/user-attachments/assets/440df550-611b-4fff-8e68-4917a6175031)
@@ -98,10 +95,13 @@ Clicking and dragging on either of the bars within the red circles in the image 
 
 As the window timeframe is adjusted, the points in the graph reflect the changes. Thus by shortening the window to 2018 to 2023, only points within this timeframe will appear while the other points will become dormant. 
 
+#### 2. Copilot
 **Copilot** allows the user to communicate with a chatbot. Please navigate to [chatbot](#chatbot) for a more detailed overview.
 
+#### 3. Full Screen
 **Full Screen** allows the user to enter full screen mode. To exit full screen, press `esc`.
 
+#### 4. Preferences
 **Preferences** allows the user to edit the color theme. After clicking **Preferences**, click **Color Theme**. This brings up options for **Dark** and **Light** mode. The default color theme for the Bike application is dark mode. 
 
 ### Help Dropdown
