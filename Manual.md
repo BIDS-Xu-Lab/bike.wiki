@@ -5,9 +5,9 @@
 2. [Getting Started](#getting-started)
 3. [Features](#features)
 4. [Dropdowns](#dropdowns)
-    - [Dataset Dropdown](#dataset-dropdown)
-    - [View Dropdown](#view-dropdown)
-    - [Help Dropdown](#help-dropdown)
+5. [Dataset Dropdown](#dataset-dropdown)
+6. [View Dropdown](#view-dropdown)
+7. [Help Dropdown](#help-dropdown)
 10. [FAQ](#faq)
 10. [Support](#support)
 10. [License](#license)
@@ -143,8 +143,8 @@ When clicking the dropdown, users are presented with three options: <br>
 **Developer Tools** allows the user to gain more access to the website functoins. The user is presented with three options: **Axes Helper**, **FPS Monitor**, **DatGUI Console**.
 
 **Axes Helper** turns on the axes lines for the 3JS plot of points. <br>
-**FPS Monitor** turns on the FPS Monitor PINEAPPLE.
-**DatGUI Console** turns on the open control DAtGUI Console PINEAPPLE.
+**FPS Monitor** turns on the FPS Monitor PINEAPPLE. <br>
+**DatGUI Console** turns on the open control DAtGUI Console PINEAPPLE. <br>
 
 ---
 
