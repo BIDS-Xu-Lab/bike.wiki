@@ -112,13 +112,13 @@ As the window timeframe is adjusted, the points in the graph reflect the changes
 <br>
 ![Copilot Menu](https://github.com/user-attachments/assets/fed45468-fd88-46de-92cd-2806499264be)
 
-Note: PINEAPPLE about API access tokens in settings.
+Note: PINEAPPLE about API access tokens in application settings.
 
 #### C. Input Bar
 In the **Input Bar** users can type out their question and press `return` to submit. The **x** button on the right clears the current input. 
 
 #### D. Voice Transcription
-The **Voice Transcription** button allows users to speak-to-text utilizing their local system's microphone. After pressing the button, users can ask their questions out loud and press the button again to stop the transcription. The default voice transcription model is built into the Web Audio API. Users can change the model to OpenAI's Whisper Transcription Service in the [Settings](#settings). 
+The **Voice Transcription** button allows users to speak-to-text utilizing their local system's microphone. After pressing the button, users can ask their questions out loud and press the button again to stop the transcription. The default voice transcription model is built into the Web Audio API. Users can change the model to OpenAI's Whisper Transcription Service in the application [Settings](#settings). 
 
 #### E. Send
 The **Send** button submits the user input text to the backend model. 
