@@ -78,7 +78,7 @@ The Dataset dropdown allows users to select different datasets available in the 
 When clicking the dropdown, users are presented with two options: <br>
 
 ### 1. Load from Local File
-**Load from Local File** allows the user to select a TSV file in their local storage and upload the data points to the BIKE Clinical NLP website. Note, this file must be in .TSV format. After a file is selected, the user can **Load the Selected File**. Depending on the size of the file, this can take as long as PINEAPPLE hours. When the file is uploaded, it is ran though the BIKE internal pipeline in order for the user to properly view and interact with the data. 
+**Load from Local File** allows the user to select a TSV file from their local storage and upload the data points to the ClinicalNLP Bike website. Note that this file must be in .TSV format. After a file is selected, the user can **Load the Selected File**. Depending on the size of the file, this can take as long as PINEAPPLE hours. When the file is uploaded, it is run through the BIKE internal pipeline to allow the user to properly view and interact with the data. 
 
 ### 2. Load from Sample
 **Load from Sample** allows the user to select one of the pre-uploaded datasets available for user interaction and investigation. 
@@ -86,7 +86,7 @@ When clicking the dropdown, users are presented with two options: <br>
 ---
 
 ## View Dropdown
-The View dropdown provides options for users to change the what is displayed. 
+The View dropdown provides options for users to change what is displayed. 
 
 When clicking the dropdown, users are presented with four options: <br>
 
@@ -95,9 +95,9 @@ When clicking the dropdown, users are presented with four options: <br>
 <br>
 ![Year Bar Chart](https://github.com/user-attachments/assets/440df550-611b-4fff-8e68-4917a6175031)
 
-Clicking and dragging on either of the bars within the red circles in the image above adjusts the timeframe window for the dataset. Therfore dragging the left bar to the center of the rectangle limits the data to the years 2018 to 2023. Additioanlly, users can drag the window after shortening the endpoints by clicking on the top of the window in the blue circle and sliding in either direction to adjust the timeframe. In this case, the window can be slid to the left to include the years 2015 to 2020. Users can also click on the bar graph itself and drag in either direction to move the window. Finally, users can create their own window by clicking anywhere in the rectangle (for example the green dot) and dragging out to their desired window length. 
+Clicking and dragging on either of the bars within the red circles in the image above adjusts the timeframe window for the dataset. Therefore, dragging the left bar to the center of the rectangle limits the data to the years 2018 to 2023. Additionally, users can drag the window after shortening the endpoints by clicking on the top of the window in the blue circle and sliding in either direction to adjust the timeframe. In this case, the window can be slid to the left to include the years 2015 to 2020. Users can also click on the bar graph itself and drag in either direction to move the window. Finally, users can create their own window by clicking anywhere in the rectangle (for example, the green dot) and dragging out to their desired window length. 
 
-As the window timeframe is adjusted, the points in the graph reflect the changes. Thus by shortening the window to 2018 to 2023, only points within this timeframe will appear while the other points will become dormant. 
+As the window timeframe is adjusted, the points in the graph reflect the changes. Thus, by shortening the window to 2018 to 2023, only points within this timeframe will appear while the other points will become dormant. 
 
 ### 2. Copilot
 **Copilot** allows the user to communicate with a chatbot. After clicking the button, the Copilot window pops up and displays the following: <br>
@@ -107,24 +107,24 @@ As the window timeframe is adjusted, the points in the graph reflect the changes
 **Clear Conversation** allows the user to clear the current chat history.
 
 #### B. Menu
-**Menu** brings up options to allow the user to export chat history and change the AI chatbot model. Users can export the current chat history or all chat histories as a json file. Furthermore, users can change the chatbot model to numerous options: OpenAI GPT-40, OpenAI GPT-3.5-Turbo, Google AI Gemini 1.0 Pro, Anthopic Claude 3 Sonnet, Me-LLaMA 70B.
+**Menu** brings up options to allow the user to export chat history and change the AI chatbot model. Users can export the current chat history or all chat histories as a JSON file. Furthermore, users can change the chatbot model to numerous options: OpenAI GPT-4.0, OpenAI GPT-3.5-Turbo, Google AI Gemini 1.0 Pro, Anthropic Claude 3 Sonnet, Me-LLaMA 70B.
 
-Note: PINEAPPLE about api access tokens in settings 
+Note: PINEAPPLE about API access tokens in settings.
 
 #### C. Input Bar
 In the **Input Bar** users can type out their question and press `return` to submit. The **x** button on the right clears the current input. 
 
 #### D. Voice Transcription
-The **Voice Transcription** button allows users to speak-to-text utilizing thier local system's microphone. After pressing on the button, users can ask thier questions outloud and repress the button to stop the transcription. The default voice transcription model is built in Web Audio API. Users can change the model to OpenAI's Whisper Transcription Service in the [Settings](#settings). 
+The **Voice Transcription** button allows users to speak-to-text utilizing their local system's microphone. After pressing the button, users can ask their questions out loud and press the button again to stop the transcription. The default voice transcription model is built into the Web Audio API. Users can change the model to OpenAI's Whisper Transcription Service in the [Settings](#settings). 
 
 #### E. Send
-The **Send** button submits the user input text to backend model. 
+The **Send** button submits the user input text to the backend model. 
 
 ### 3. Full Screen
 **Full Screen** allows the user to enter full screen mode. To exit full screen, press `esc`.
 
 ### 4. Preferences
-**Preferences** allows the user to edit the color theme. After clicking **Preferences**, click **Color Theme**. This brings up options for **Dark** and **Light** mode. The default color theme for the Bike application is dark mode. 
+**Preferences** allows the user to edit the color theme. After clicking **Preferences**, click **Color Theme**. This brings up options for **Dark** and **Light** mode. The default color theme for the ClinicalNLP Bike application is dark mode. 
 
 ---
 
@@ -134,17 +134,17 @@ The Help dropdown contains resources to assist users in navigating and utilizing
 When clicking the dropdown, users are presented with three options: <br>
 
 ### 1. About
-**About** allows the user to PIENAPPLE
+**About** allows the user to PINEAPPLE.
 
 ### 2. Report Issue
 **Report Issue** allows the user to PINEAPPLE.
 
 ### 3. Developer Tools
-**Developer Tools** allows the user to gain more access to the website functoins. The user is presented with three options: **Axes Helper**, **FPS Monitor**, **DatGUI Console**.
+**Developer Tools** allows the user to gain more access to the website functions. The user is presented with three options: **Axes Helper**, **FPS Monitor**, **DatGUI Console**.
 
 **Axes Helper** turns on the axes lines for the 3JS plot of points. <br>
 **FPS Monitor** turns on the FPS Monitor PINEAPPLE. <br>
-**DatGUI Console** turns on the open control DAtGUI Console PINEAPPLE. <br>
+**DatGUI Console** turns on the open control DatGUI Console PINEAPPLE. <br>
 
 ---
 
