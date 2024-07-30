@@ -68,7 +68,7 @@ In addition to the system features, support features that aid the user in naviga
 ## Dropdowns
 The dropdown menu is located in the top right corner of the screen. 
 <br>
-![dropdown menu](https://github.com/user-attachments/assets/535778b0-3a60-4bd6-b371-b5106b24f8cb)
+![dropdown menu](https://github.com/user-attachments/assets/b59ded53-deb4-4938-ba6a-edf271a80cda)
 
 ---
 
@@ -101,13 +101,16 @@ As the window timeframe is adjusted, the points in the graph reflect the changes
 
 ### 2. Copilot
 **Copilot** allows the user to communicate with a chatbot. After clicking the button, the Copilot window pops up and displays the following: <br>
-![Copilot pop-up](/src)
+![Copilot pop-up](https://github.com/user-attachments/assets/982794a3-eea1-452d-a62d-e57b3481c046)
+
 <!-- Please navigate to [chatbot](#chatbot) for a more detailed overview. -->
 #### A. Clear Conversation
 **Clear Conversation** allows the user to clear the current chat history.
 
 #### B. Menu
-**Menu** brings up options to allow the user to export chat history and change the AI chatbot model. Users can export the current chat history or all chat histories as a JSON file. Furthermore, users can change the chatbot model to numerous options: OpenAI GPT-4.0, OpenAI GPT-3.5-Turbo, Google AI Gemini 1.0 Pro, Anthropic Claude 3 Sonnet, Me-LLaMA 70B.
+**Menu** brings up options to allow the user to export chat history and change the AI chatbot model. Users can export the current chat history or all chat histories as a JSON file. Furthermore, users can change the chatbot model to numerous options: OpenAI GPT-4.0, OpenAI GPT-3.5-Turbo, Google AI Gemini 1.0 Pro, Anthropic Claude 3 Sonnet, Me-LLaMA 70B. 
+<br>
+![Copilot Menu](https://github.com/user-attachments/assets/fed45468-fd88-46de-92cd-2806499264be)
 
 Note: PINEAPPLE about API access tokens in settings.
 
