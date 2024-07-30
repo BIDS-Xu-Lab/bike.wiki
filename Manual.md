@@ -70,23 +70,27 @@ The dropdown menu is located in the top right corner of the screen.
 <br>
 ![dropdown menu](https://github.com/user-attachments/assets/535778b0-3a60-4bd6-b371-b5106b24f8cb)
 
-### Dataset Dropdown
+---
+
+## Dataset Dropdown
 The Dataset dropdown allows users to select different datasets available in the ClinicalNLP Bike system. Users can switch between datasets to explore various data points and gain insights from different sources.
 
 When clicking the dropdown, users are presented with two options: <br>
 
-#### 1. Load from Local File
+### 1. Load from Local File
 **Load from Local File** allows the user to select a TSV file in their local storage and upload the data points to the BIKE Clinical NLP website. Note, this file must be in .TSV format. After a file is selected, the user can **Load the Selected File**. Depending on the size of the file, this can take as long as PINEAPPLE hours. When the file is uploaded, it is ran though the BIKE internal pipeline in order for the user to properly view and interact with the data. 
 
-#### 2. Load from Sample
+### 2. Load from Sample
 **Load from Sample** allows the user to select one of the pre-uploaded datasets available for user interaction and investigation. 
 
-### View Dropdown
+---
+
+## View Dropdown
 The View dropdown provides options for users to change the what is displayed. 
 
 When clicking the dropdown, users are presented with four options: <br>
 
-#### 1. Year Bar Chart
+### 1. Year Bar Chart
 **Year Bar Chart** allows the user to add or remove the component from the bottom of the screen. This component displays a bar chart of the number of points in the graph by year.
 <br>
 ![Year Bar Chart](https://github.com/user-attachments/assets/440df550-611b-4fff-8e68-4917a6175031)
@@ -95,17 +99,52 @@ Clicking and dragging on either of the bars within the red circles in the image 
 
 As the window timeframe is adjusted, the points in the graph reflect the changes. Thus by shortening the window to 2018 to 2023, only points within this timeframe will appear while the other points will become dormant. 
 
-#### 2. Copilot
-**Copilot** allows the user to communicate with a chatbot. Please navigate to [chatbot](#chatbot) for a more detailed overview.
+### 2. Copilot
+**Copilot** allows the user to communicate with a chatbot. After clicking the button, the Copilot window pops up and displays the following: <br>
+![Copilot pop-up](/src)
+<!-- Please navigate to [chatbot](#chatbot) for a more detailed overview. -->
+#### A. Clear Conversation
+**Clear Conversation** allows the user to clear the current chat history.
 
-#### 3. Full Screen
+#### B. Menu
+**Menu** brings up options to allow the user to export chat history and change the AI chatbot model. Users can export the current chat history or all chat histories as a json file. Furthermore, users can change the chatbot model to numerous options: OpenAI GPT-40, OpenAI GPT-3.5-Turbo, Google AI Gemini 1.0 Pro, Anthopic Claude 3 Sonnet, Me-LLaMA 70B.
+
+Note: PINEAPPLE about api access tokens in settings 
+
+#### C. Input Bar
+In the **Input Bar** users can type out their question and press `return` to submit. The **x** button on the right clears the current input. 
+
+#### D. Voice Transcription
+The **Voice Transcription** button allows users to speak-to-text utilizing thier local system's microphone. After pressing on the button, users can ask thier questions outloud and repress the button to stop the transcription. The default voice transcription model is built in Web Audio API. Users can change the model to OpenAI's Whisper Transcription Service in the [Settings](#settings). 
+
+#### E. Send
+The **Send** button submits the user input text to backend model. 
+
+### 3. Full Screen
 **Full Screen** allows the user to enter full screen mode. To exit full screen, press `esc`.
 
-#### 4. Preferences
+### 4. Preferences
 **Preferences** allows the user to edit the color theme. After clicking **Preferences**, click **Color Theme**. This brings up options for **Dark** and **Light** mode. The default color theme for the Bike application is dark mode. 
 
-### Help Dropdown
+---
+
+## Help Dropdown
 The Help dropdown contains resources to assist users in navigating and utilizing the ClinicalNLP Bike system. This includes links to tutorials, documentation, and contact information for support. It ensures users have access to the necessary tools to effectively use the system.
+
+When clicking the dropdown, users are presented with three options: <br>
+
+### 1. About
+**About** allows the user to PIENAPPLE
+
+### 2. Report Issue
+**Report Issue** allows the user to PINEAPPLE.
+
+### 3. Developer Tools
+**Developer Tools** allows the user to gain more access to the website functoins. The user is presented with three options: **Axes Helper**, **FPS Monitor**, **DatGUI Console**.
+
+**Axes Helper** turns on the axes lines for the 3JS plot of points. <br>
+**FPS Monitor** turns on the FPS Monitor PINEAPPLE.
+**DatGUI Console** turns on the open control DAtGUI Console PINEAPPLE.
 
 ---
 
