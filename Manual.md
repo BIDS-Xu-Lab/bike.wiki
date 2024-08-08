@@ -96,15 +96,31 @@ Selecting **My Profile** opens a pop-up window that allows the user to see their
 <br>
 ![My Profile pop-up](image)
 
-In the pop-up there are three tabs. The first tab *My Account**, displays basic information including the name and email of the user. The second tab **Quota and Usage** displays how many datasets the user has uploaded and how many messages the user has sent with respect to quota or maximum allowance. The final tab **Logs** displays recent log statements pertaining to the user's dataset pipeline progress PINEAPPLE. The user can click the **Refresh** button to get any new logs from the backend.  
+In the pop-up there are three tabs. The first tab *My Account**, displays basic information including the name and email of the user. The second tab **Quota and Usage** displays how many datasets the user has uploaded and how many messages the user has sent with respect to quota or maximum allowance. The final tab **Logs** displays recent log statements pertaining to the user's dataset pipeline progress PINEAPPLE. The user can click the **Refresh** button to retrieve any new logs from the backend.  
 
 ### 2. My Datasets
-
+Selecting **My Datasets** opens a pop-up window that allows the user to see information about their uploaded datasets. 
 <br>
 ![My Datasets pop-up](image)
 
+In the top left, users can select **Refresh List** to refresh the status updates of their datasets. Next to this, users can upload their own personal dataset by selecting **+New Dataset**. This opens another pop-up window. 
+<br>
+> ![Upload Dataset pop-up](image)
 
-### 3. Sign out. 
+> In the first section of this window, the user is able to upload a dataset in two different formats. Datasets can be created from a PubMed query such as "COVID-19"[MeSH Terms] or "type 2 diabetes mellitus"[All Fields] or using a list of PMIDs. Users can select the radio buttons to specify which format they would like to use, and they can also consult the [PubMed User Guide](https://pubmed.ncbi.nlm.nih.gov/help/) which is linked underneath the format options. 
+
+> Below the format options, there is a text box for the user to type in/paste their PubMed query or PMID list. Beneath the text box, there is a button **Estimate Size** that PINEAPPLE. Finally, users can select **Upload dataset of the above query** to begin uploading the dataset into the backend pipeline PINEAPPLE. 
+
+> At the bottom of the pop-up users can select **Back to My Datasets** to go back to the My Datasets pop-up or **Close** to exit the pop-up window fully. 
+
+In the top right, there is a text-box that allows users to filter their datasets using keywords. Next to this is a corresponding clear button to clear the input.  
+
+In the main body of the pop-up, a list of the user's uploaded datasets is displayed with information on the 
+Dataset, Type, Status, Last Updated, and Actions (actions PINEAPPLE?). Note: a user is only allowed a maximum of 10 personal datasets. 
+
+### 3. Sign out.
+**Sign out** allows the user to sign out of their profile. 
+
 ---
 
 ## Dataset Dropdown
