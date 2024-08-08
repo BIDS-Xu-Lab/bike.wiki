@@ -4,6 +4,7 @@
 1. [Introduction](#introduction)
 2. [Getting Started](#getting-started)
 3. [Features](#features)
+4. [Welcome Panel](#welcome-panel)
 4. [Dropdowns](#dropdowns)
     - [Dataset Dropdown](#dataset-dropdown)
     - [View Dropdown](#view-dropdown)
@@ -65,11 +66,45 @@ In addition to the system features, support features that aid the user in naviga
 
 ---
 
+## Welcome Panel
+The Welcome Panel is initially loaded when the user accesses the website. 
+<br>
+![Website Panel](img source)
+
+In the first column there is a list of publicly available datasets such as COVID-19, informatics, and more. These datasets are preloaded and allow the user to immediately begin exploring the data. 
+
+In the second column there is a button to **Log in/Sign up** that allows users to access and experience the full features of the application. These include uploading custom datasets and saving PINEAPPLE marked up/annotated point cloud views. Beneath this is a **Help** section that provides the user with a list of resources. These include Get Started with Biomedical Knowledge Explorer, System Features and Documentation, and How it works?. 
+
+---
+
 ## Dropdowns
 The dropdown menu is located in the top right corner of the screen. 
 <br>
-![dropdown menu](https://github.com/user-attachments/assets/b59ded53-deb4-4938-ba6a-edf271a80cda)
+![dropdown menu](new image)
 
+---
+
+## User Dropdown
+Before users have access to the User dropdown, they must first sign in through the **Sign in** button. This prompts a pop-up window that enables the user to sign in through the google authentication service. Once the user is signed in, the button is replaced by a Profile dropdown menu. 
+<br>
+![dropdown menu after signed in](image)
+
+When clicking the dropdown, users are presented with three options: <br>
+
+### 1. My Profile
+Selecting **My Profile** opens a pop-up window that allows the user to see their personal information. 
+<br>
+![My Profile pop-up](image)
+
+In the pop-up there are three tabs. The first tab *My Account**, displays basic information including the name and email of the user. The second tab **Quota and Usage** displays how many datasets the user has uploaded and how many messages the user has sent with respect to quota or maximum allowance. The final tab **Logs** displays recent log statements pertaining to the user's dataset pipeline progress PINEAPPLE. The user can click the **Refresh** button to get any new logs from the backend.  
+
+### 2. My Datasets
+
+<br>
+![My Datasets pop-up](image)
+
+
+### 3. Sign out. 
 ---
 
 ## Dataset Dropdown
